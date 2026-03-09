@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Royal Teh - Rahasia Tubuh Ideal & Sehat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+        
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+        .bg-royal-green { background-color: #064e3b; }
+        .text-gold { color: #d4af37; }
+        .bg-gold { background-color: #d4af37; }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(6, 78, 59, 0.8), rgba(6, 78, 59, 0.8)), 
+                        url('https://images.unsplash.com/photo-1576091160550-2173dad99961?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <nav class="fixed w-full z-50 bg-white/95 border-b border-gold/20 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold bg-royal-green text-white px-4 py-1 rounded">EL ROYAL</div>
+            <a href="#order" class="bg-gold text-white px-6 py-2 rounded-full font-semibold hover:bg-yellow-600 transition shadow-md">Pesan Sekarang</a>
+        </div>
+    </nav>
+
+    <section class="hero-gradient pt-40 pb-24 px-6 text-white text-center">
+        <div class="container mx-auto max-w-4xl">
+            <h1 class="text-4xl md:text-6xl mb-6 leading-tight">Kembalikan Percaya Diri dengan Tubuh Ideal</h1>
+            <p class="text-lg md:text-xl mb-10 opacity-90">Solusi herbal premium untuk melancarkan pencernaan dan menghambat pembentukan lemak secara alami.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#produk" class="bg-gold text-white px-8 py-4 rounded-lg font-bold text-lg shadow-lg hover:scale-105 transition">Cek Varian Teh</a>
+                <a href="#manfaat" class="bg-white/10 backdrop-blur-md border border-white/30 px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/20 transition">Pelajari Manfaat</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="manfaat" class="py-20 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-royal-green mb-4">Keunggulan El Royal Teh</h2>
+            <p class="text-gray-600">Alasan mengapa ribuan orang memilih kami</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-gold text-center">
+                <i class="fas fa-hand-paper text-3xl text-gold mb-4"></i>
+                <h4 class="font-bold mb-2">Kendalikan Nafsu Makan</h4>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-gold text-center">
+                <i class="fas fa-leaf text-3xl text-gold mb-4"></i>
+                <h4 class="font-bold mb-2">Lancar Pencernaan</h4>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-gold text-center">
+                <i class="fas fa-weight text-3xl text-gold mb-4"></i>
+                <h4 class="font-bold mb-2">Turunkan Berat Badan</h4>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-gold text-center">
+                <i class="fas fa-fire text-3xl text-gold mb-4"></i>
+                <h4 class="font-bold mb-2">Hambat Lemak</h4>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-gold text-center">
+                <i class="fas fa-heartbeat text-3xl text-gold mb-4"></i>
+                <h4 class="font-bold mb-2">Jaga Metabolisme</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="produk" class="py-20 bg-emerald-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-royal-green">Pilihan Paket Premium</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-gold/10">
+                    <div class="bg-gray-200 h-72 flex items-center justify-center p-4">
+                        <div class="text-center">
+                            <i class="fas fa-mug-hot text-6xl text-red-800 mb-2"></i>
+                            <p class="font-bold text-red-900">ROYAL DETOX SLIMMING TEA</p>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3">Royal Detox Slimming Tea</h3>
+                        <p class="text-gray-600 mb-6 text-sm">Varian botol merah ikonik untuk proses detoksifikasi tubuh yang maksimal dan membersihkan usus.</p>
+                        <button onclick="pilihProduk('Royal Detox Slimming Tea')" class="w-full py-3 border-2 border-gold text-gold font-bold rounded-xl hover:bg-gold hover:text-white transition">Pilih Paket Ini</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-gold/10">
+                    <div class="bg-gray-200 h-72 flex items-center justify-center p-4">
+                        <div class="text-center">
+                            <i class="fas fa-mortar-pestle text-6xl text-emerald-800 mb-2"></i>
+                            <p class="font-bold text-emerald-900">EL ROYAL PREMIUM HERBAL TEA</p>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3">El Royal Premium Herbal Tea</h3>
+                        <p class="text-gray-600 mb-6 text-sm">Terdiri dari varian Morning & Night Slimming Tea untuk hasil pembakaran lemak 24 jam non-stop.</p>
+                        <button onclick="pilihProduk('El Royal Premium Herbal Tea')" class="w-full py-3 border-2 border-gold text-gold font-bold rounded-xl hover:bg-gold hover:text-white transition">Pilih Paket Ini</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="py-24 container mx-auto px-6">
+        <div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+            <div class="bg-royal-green p-8 text-center text-white">
+                <h3 class="text-2xl font-bold mb-2">Lengkapi Data Pemesanan</h3>
+                <p class="opacity-80 text-sm">Isi form di bawah untuk terhubung langsung dengan Admin WhatsApp kami</p>
+            </div>
+            <form id="formPemesanan" class="p-8 md:p-12 space-y-6">
+                <div>
+                    <label class="block text-sm font-bold text-royal-green mb-2">Nama Lengkap</label>
+                    <input type="text" id="nama" required placeholder="Contoh: Muhammad Rifqi" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-royal-green mb-2">Alamat Lengkap</label>
+                    <textarea id="alamat" required placeholder="Nama jalan, Nomor rumah, RT/RW, Kecamatan" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none transition h-32"></textarea>
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-royal-green mb-2">Varian Produk</label>
+                    <select id="produk" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-gold outline-none">
+                        <option value="Royal Detox Slimming Tea">Royal Detox Slimming Tea</option>
+                        <option value="El Royal Premium Herbal Tea">El Royal Premium Herbal Tea</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-3 transition transform hover:-translate-y-1">
+                    <i class="fab fa-whatsapp text-2xl"></i> Kirim & Pesan via WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-royal-green py-12 text-center text-white/60 text-sm border-t border-white/10">
+        <div class="mb-6">
+            <h2 class="text-white text-xl font-bold">EL ROYAL TEH</h2>
+            <p>Solusi Alami, Tubuh Sehat, Hati Senang.</p>
+        </div>
+        <p>&copy; 2026 El Royal Teh Indonesia. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Fungsi untuk autoselect produk saat klik tombol "Pilih Paket"
+        function pilihProduk(namaProduk) {
+            document.getElementById('produk').value = namaProduk;
+            document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Logic Form dan Redirect WA
+        document.getElementById('formPemesanan').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Ambil values
+            const nama = document.getElementById('nama').value;
+            const alamat = document.getElementById('alamat').value;
+            const produk = document.getElementById('produk').value;
+            const phone = "62895373914014";
+
+            // Template pesan
+            const text = `Halo Admin El Royal Teh,%0A%0ASaya ingin memesan produk dengan detail berikut:%0A%0A` +
+                         `*Nama:* ${nama}%0A` +
+                         `*Alamat:* ${alamat}%0A` +
+                         `*Produk:* ${produk}%0A%0A` +
+                         `Mohon info total harga dan ongkirnya ya. Terima kasih!`;
+
+            // Redirect ke WA
+            window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+        });
+    </script>
+</body>
+</html>
